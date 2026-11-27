@@ -3,6 +3,8 @@
 💻 Software Developer
 ⚙️ Backend • 🧩 Full Stack • 🧠 AI
 
+![hudie space](space.jpg)
+
 ## 😊 About Me
 I am a Software Developer with 4 years of professional experience mainly in Backend Development. I also have experience in Full-Stack development and a background in Artificial Intelligence, including:
 - Machine Learning
