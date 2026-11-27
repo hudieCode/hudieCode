@@ -44,7 +44,7 @@ Tech: ☕ Java • 🧠 PDDL • ☸️ OpenShift
 📋 Automated Planning
 🏗️ Software Architecture
 
-## 🎹 Beyond Code
+## 🌟 Beyond Code
 🎹 Music
 🎮 Videogames
 📖 Reading
