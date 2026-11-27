@@ -1,16 +1,38 @@
-## Hi there 👋
+# ![Hi there](Hi there.jpg) Hi there!  I'm Viridiana
 
-<!--
-**hudieCode/hudieCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a Software Developer with 4 years of professional experience mainly in Backend Development. I also have experience in Full-Stack development and a background in Artificial Intelligence, including:
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Computer Vision
+- Automated Planning (PDDL)
 
-Here are some ideas to get you started:
+## ⚙️ Tech Stack
+### Backend
+☕ Java • 🌱 Spring Boot • 🔌 REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Databases
+🐬 MySQL • 🍃 MongoDB • 🗃️ Oracle
+
+### DevOps & Cloud
+🐳 Docker • 🤖 Jenkins  • ☸️ OpenShift  • 🔧 Git  • 🐙 GitHub
+
+### AI & Data
+🐍 Python  • 🧠 Machine Learning  • 🤖 Deep Learning  • 💬 NLP  • 👁️ Computer Vision
+
+## 🚀 Featured Projects ![I made these](I made these.png)
+
+
+### ☸️ OpenShift PDDL Simulator
+Personal project that explores automated planning concepts using PDDL and OpenShift infrastructure simulation.
+Currently focused on pod and node state changes, with plans to support more complex infrastructure scenarios in the future.
+
+Tech: ☕ Java • 🧠 PDDL • ☸️ OpenShift
+
+## 🎹 Beyond Code
+
+🎹 Music
+🎮 Videogames
+📚 Reading
+🦆 Duck lover
