@@ -21,8 +21,8 @@ I am a Software Developer with 4 years of professional experience mainly in Back
 ### DevOps & Cloud
 🐳 Docker • 🤖 Jenkins  • ☸️ OpenShift  • 🔧 Git  • 🐙 GitHub
 
-### AI & Data
-🐍 Python  • 🧠 Machine Learning  • 🤖 Deep Learning  • 💬 NLP  • 👁️ Computer Vision
+### AI
+🐍 Python  • 🧠 Machine Learning  • 🤖 Deep Learning  • 💬 Natural Language Processing  • 👁️ Computer Vision • 📋 Automated Planning (PDDL)
 
 ## 🚀 Featured Projects ![I made these](I_made_these.png)
 
