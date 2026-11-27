@@ -21,7 +21,7 @@ I am a Software Developer with 4 years of professional experience mainly in Back
 ### AI & Data
 🐍 Python  • 🧠 Machine Learning  • 🤖 Deep Learning  • 💬 NLP  • 👁️ Computer Vision
 
-## 🚀 Featured Projects ![I made these](I made these.png)
+## 🚀 Featured Projects ![I made these](I_made_these.png)
 
 
 ### ☸️ OpenShift PDDL Simulator
