@@ -31,6 +31,7 @@ I am a Software Developer with 4 years of professional experience mainly in Back
 ### ☸️ OpenShift PDDL Simulator
 Personal project that explores automated planning concepts using PDDL and OpenShift infrastructure simulation.
 Currently focused on pod and node state changes, with plans to support more complex infrastructure scenarios in the future.
+
 Tech: ☕ Java • 🧠 PDDL • ☸️ OpenShift
 
 ## 📚 Currently Learning
