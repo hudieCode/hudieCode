@@ -3,7 +3,7 @@
 💻 Software Developer
 ⚙️ Backend • 🧩 Full Stack • 🧠 AI
 
-## About Me
+## 😊 About Me
 I am a Software Developer with 4 years of professional experience mainly in Backend Development. I also have experience in Full-Stack development and a background in Artificial Intelligence, including:
 - Machine Learning
 - Deep Learning
@@ -11,17 +11,17 @@ I am a Software Developer with 4 years of professional experience mainly in Back
 - Computer Vision
 - Automated Planning (PDDL)
 
-## ⚙️ Tech Stack
-### Backend
+## 💻 Tech Stack
+### ⚙️ Backend
 ☕ Java • 🌱 Spring Boot • 🔌 REST APIs
 
-### Databases
+### 🗄️ Databases
 🐬 MySQL • 🍃 MongoDB • 🗃️ Oracle
 
-### DevOps & Cloud
+### ☁️ DevOps & Cloud
 🐳 Docker • 🤖 Jenkins  • ☸️ OpenShift  • 🔧 Git  • 🐙 GitHub
 
-### AI
+### 🤖 AI
 🐍 Python  • 🧠 Machine Learning  • 🤖 Deep Learning  • 💬 Natural Language Processing  • 👁️ Computer Vision • 📋 Automated Planning (PDDL)
 
 ## 🚀 Featured Projects ![I made these](I_made_these.png)
@@ -31,7 +31,7 @@ Personal project that explores automated planning concepts using PDDL and OpenSh
 Currently focused on pod and node state changes, with plans to support more complex infrastructure scenarios in the future.
 Tech: ☕ Java • 🧠 PDDL • ☸️ OpenShift
 
-## Currently Learning
+## 📚 Currently Learning
 ☁️ Cloud Technologies
 🔧 Advanced Git & GitHub
 🏗️ Software Architecture
@@ -47,7 +47,7 @@ Tech: ☕ Java • 🧠 PDDL • ☸️ OpenShift
 ## 🎹 Beyond Code
 🎹 Music
 🎮 Videogames
-📚 Reading
+📖 Reading
 🦆 Duck lover
 
 ## 📫 Contact
